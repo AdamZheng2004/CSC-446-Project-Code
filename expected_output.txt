@@ -1,0 +1,420 @@
+Running pilot replications for warm-up analysis...
+  Pilot run 1/8 done.
+  Pilot run 2/8 done.
+  Pilot run 3/8 done.
+  Pilot run 4/8 done.
+  Pilot run 5/8 done.
+  Pilot run 6/8 done.
+  Pilot run 7/8 done.
+  Pilot run 8/8 done.
+Warm-up period: 1000 ms (Welch plot saved to welch_plot.png)
+
+Generating common random input streams...
+Input stream for seed 1 generated (6513 arrivals).
+Input stream for seed 2 generated (6439 arrivals).
+Input stream for seed 3 generated (6601 arrivals).
+Input stream for seed 4 generated (6533 arrivals).
+Input stream for seed 5 generated (6638 arrivals).
+Input stream for seed 6 generated (6623 arrivals).
+Input stream for seed 7 generated (6494 arrivals).
+Input stream for seed 8 generated (6440 arrivals).
+
+Running baseline scenario...
+  Baseline run 1/8 done.
+  Baseline run 2/8 done.
+  Baseline run 3/8 done.
+  Baseline run 4/8 done.
+  Baseline run 5/8 done.
+  Baseline run 6/8 done.
+  Baseline run 7/8 done.
+  Baseline run 8/8 done.
+
+Starting Baseline Run 1
+1. Network Throughput
+Throughput: 0.1339 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.5755 ms
+99th Percentile Latency: 35.3589 ms
+
+3. Node Utilization
+Node 1: 17.9117%
+Node 2: 13.4312%
+Node 3: 7.0402%
+Node 4: 7.7424%
+Node 5: 12.7720%
+Node 6: 13.7282%
+Node 7: 11.6671%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5417, Lambda*W = 0.5417, Difference = 0.0000
+Node 2: L = 0.2739, Lambda*W = 0.2739, Difference = 0.0000
+Node 3: L = 0.2816, Lambda*W = 0.2816, Difference = 0.0000
+Node 4: L = 0.3871, Lambda*W = 0.3871, Difference = 0.0000
+Node 5: L = 0.3842, Lambda*W = 0.3842, Difference = 0.0000
+Node 6: L = 0.1505, Lambda*W = 0.1505, Difference = 0.0000
+Node 7: L = 0.4668, Lambda*W = 0.4668, Difference = 0.0000
+
+Starting Baseline Run 2
+1. Network Throughput
+Throughput: 0.1323 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.6809 ms
+99th Percentile Latency: 37.2334 ms
+
+3. Node Utilization
+Node 1: 17.6222%
+Node 2: 13.1726%
+Node 3: 6.9242%
+Node 4: 7.6613%
+Node 5: 12.7571%
+Node 6: 14.1392%
+Node 7: 11.5949%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5320, Lambda*W = 0.5320, Difference = 0.0000
+Node 2: L = 0.2687, Lambda*W = 0.2687, Difference = 0.0000
+Node 3: L = 0.2770, Lambda*W = 0.2770, Difference = 0.0000
+Node 4: L = 0.3831, Lambda*W = 0.3831, Difference = 0.0000
+Node 5: L = 0.3842, Lambda*W = 0.3842, Difference = 0.0000
+Node 6: L = 0.1615, Lambda*W = 0.1615, Difference = 0.0000
+Node 7: L = 0.4640, Lambda*W = 0.4640, Difference = 0.0000
+
+Starting Baseline Run 3
+1. Network Throughput
+Throughput: 0.1354 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.6624 ms
+99th Percentile Latency: 36.7911 ms
+
+3. Node Utilization
+Node 1: 18.0213%
+Node 2: 13.6139%
+Node 3: 7.1383%
+Node 4: 7.8174%
+Node 5: 13.0960%
+Node 6: 13.8500%
+Node 7: 11.8454%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5455, Lambda*W = 0.5455, Difference = 0.0000
+Node 2: L = 0.2779, Lambda*W = 0.2779, Difference = 0.0000
+Node 3: L = 0.2855, Lambda*W = 0.2855, Difference = 0.0000
+Node 4: L = 0.3909, Lambda*W = 0.3909, Difference = 0.0000
+Node 5: L = 0.3949, Lambda*W = 0.3949, Difference = 0.0000
+Node 6: L = 0.1562, Lambda*W = 0.1562, Difference = 0.0000
+Node 7: L = 0.4741, Lambda*W = 0.4741, Difference = 0.0000
+
+Starting Baseline Run 4
+1. Network Throughput
+Throughput: 0.1338 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.6561 ms
+99th Percentile Latency: 35.8810 ms
+
+3. Node Utilization
+Node 1: 17.8358%
+Node 2: 13.2541%
+Node 3: 7.0055%
+Node 4: 7.8154%
+Node 5: 12.9661%
+Node 6: 13.8536%
+Node 7: 11.6783%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5393, Lambda*W = 0.5393, Difference = 0.0000
+Node 2: L = 0.2707, Lambda*W = 0.2707, Difference = 0.0000
+Node 3: L = 0.2802, Lambda*W = 0.2802, Difference = 0.0000
+Node 4: L = 0.3908, Lambda*W = 0.3908, Difference = 0.0000
+Node 5: L = 0.3915, Lambda*W = 0.3915, Difference = 0.0000
+Node 6: L = 0.1562, Lambda*W = 0.1562, Difference = 0.0000
+Node 7: L = 0.4674, Lambda*W = 0.4674, Difference = 0.0000
+
+Starting Baseline Run 5
+1. Network Throughput
+Throughput: 0.1364 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.6632 ms
+99th Percentile Latency: 35.8038 ms
+
+3. Node Utilization
+Node 1: 18.2343%
+Node 2: 13.7711%
+Node 3: 7.2322%
+Node 4: 7.8369%
+Node 5: 13.4866%
+Node 6: 12.7061%
+Node 7: 11.9524%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5524, Lambda*W = 0.5524, Difference = 0.0000
+Node 2: L = 0.2830, Lambda*W = 0.2830, Difference = 0.0000
+Node 3: L = 0.2893, Lambda*W = 0.2893, Difference = 0.0000
+Node 4: L = 0.3918, Lambda*W = 0.3918, Difference = 0.0000
+Node 5: L = 0.4058, Lambda*W = 0.4058, Difference = 0.0000
+Node 6: L = 0.1455, Lambda*W = 0.1455, Difference = 0.0000
+Node 7: L = 0.4784, Lambda*W = 0.4784, Difference = 0.0000
+
+Starting Baseline Run 6
+1. Network Throughput
+Throughput: 0.1356 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.5302 ms
+99th Percentile Latency: 35.8850 ms
+
+3. Node Utilization
+Node 1: 18.0709%
+Node 2: 13.4486%
+Node 3: 7.0728%
+Node 4: 7.9515%
+Node 5: 12.6459%
+Node 6: 13.6979%
+Node 7: 11.8877%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5475, Lambda*W = 0.5475, Difference = 0.0000
+Node 2: L = 0.2758, Lambda*W = 0.2758, Difference = 0.0000
+Node 3: L = 0.2829, Lambda*W = 0.2829, Difference = 0.0000
+Node 4: L = 0.3976, Lambda*W = 0.3976, Difference = 0.0000
+Node 5: L = 0.3801, Lambda*W = 0.3801, Difference = 0.0000
+Node 6: L = 0.1526, Lambda*W = 0.1526, Difference = 0.0000
+Node 7: L = 0.4758, Lambda*W = 0.4758, Difference = 0.0000
+
+Starting Baseline Run 7
+1. Network Throughput
+Throughput: 0.1330 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.7122 ms
+99th Percentile Latency: 36.4179 ms
+
+3. Node Utilization
+Node 1: 17.7604%
+Node 2: 13.3561%
+Node 3: 6.9944%
+Node 4: 7.9107%
+Node 5: 12.5364%
+Node 6: 13.4644%
+Node 7: 11.6459%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5373, Lambda*W = 0.5373, Difference = 0.0000
+Node 2: L = 0.2751, Lambda*W = 0.2751, Difference = 0.0000
+Node 3: L = 0.2798, Lambda*W = 0.2798, Difference = 0.0000
+Node 4: L = 0.3955, Lambda*W = 0.3955, Difference = 0.0000
+Node 5: L = 0.3772, Lambda*W = 0.3772, Difference = 0.0000
+Node 6: L = 0.1580, Lambda*W = 0.1580, Difference = 0.0000
+Node 7: L = 0.4660, Lambda*W = 0.4660, Difference = 0.0000
+
+Starting Baseline Run 8
+1. Network Throughput
+Throughput: 0.1321 packets/ms
+
+2. End-to-End Latency (System Response Time)
+Mean Latency: 18.5938 ms
+99th Percentile Latency: 36.2435 ms
+
+3. Node Utilization
+Node 1: 17.5287%
+Node 2: 12.8920%
+Node 3: 6.9789%
+Node 4: 7.9038%
+Node 5: 12.9196%
+Node 6: 12.1407%
+Node 7: 11.5874%
+
+4. Buffer Congestion (Node 3)
+Average Queue Length: 0.0000
+Blocking Probability: 0.0000
+
+5. Little's Law Verification
+Node 1: L = 0.5296, Lambda*W = 0.5296, Difference = 0.0000
+Node 2: L = 0.2623, Lambda*W = 0.2623, Difference = 0.0000
+Node 3: L = 0.2792, Lambda*W = 0.2792, Difference = 0.0000
+Node 4: L = 0.3952, Lambda*W = 0.3952, Difference = 0.0000
+Node 5: L = 0.3894, Lambda*W = 0.3894, Difference = 0.0000
+Node 6: L = 0.1361, Lambda*W = 0.1361, Difference = 0.0000
+Node 7: L = 0.4637, Lambda*W = 0.4637, Difference = 0.0000
+
+6. Baseline 95% Confidence Intervals
+Throughput: 0.1341 (95% CI: 0.1327, 0.1354)
+Mean Latency: 18.6343 (95% CI: 18.5831, 18.6855)
+P99 Latency: 36.2018 (95% CI: 35.6990, 36.7046)
+Node 3 Average Queue: 0.0000 (95% CI: 0.0000, 0.0000)
+Node 3 Blocking Probability: 0.0000 (95% CI: 0.0000, 0.0000)
+Node 1 Utilization: 17.8732% (95% CI: 17.6762%, 18.0702%)
+Node 2 Utilization: 13.3674% (95% CI: 13.1415%, 13.5934%)
+Node 3 Utilization: 7.0483% (95% CI: 6.9662%, 7.1304%)
+Node 4 Utilization: 7.8299% (95% CI: 7.7504%, 7.9094%)
+Node 5 Utilization: 12.8975% (95% CI: 12.6485%, 13.1464%)
+Node 6 Utilization: 13.4475% (95% CI: 12.8819%, 14.0132%)
+Node 7 Utilization: 11.7324% (95% CI: 11.6142%, 11.8506%)
+
+Running Proposed...
+  Proposed run 1/8 done.
+  Proposed run 2/8 done.
+  Proposed run 3/8 done.
+  Proposed run 4/8 done.
+  Proposed run 5/8 done.
+  Proposed run 6/8 done.
+  Proposed run 7/8 done.
+  Proposed run 8/8 done.
+Proposed completed.
+
+Running Alternative 1...
+  Alternative 1 run 1/8 done.
+  Alternative 1 run 2/8 done.
+  Alternative 1 run 3/8 done.
+  Alternative 1 run 4/8 done.
+  Alternative 1 run 5/8 done.
+  Alternative 1 run 6/8 done.
+  Alternative 1 run 7/8 done.
+  Alternative 1 run 8/8 done.
+Alternative 1 completed.
+
+Running Alternative 2...
+  Alternative 2 run 1/8 done.
+  Alternative 2 run 2/8 done.
+  Alternative 2 run 3/8 done.
+  Alternative 2 run 4/8 done.
+  Alternative 2 run 5/8 done.
+  Alternative 2 run 6/8 done.
+  Alternative 2 run 7/8 done.
+  Alternative 2 run 8/8 done.
+Alternative 2 completed.
+
+Running Alternative 3...
+  Alternative 3 run 1/8 done.
+  Alternative 3 run 2/8 done.
+  Alternative 3 run 3/8 done.
+  Alternative 3 run 4/8 done.
+  Alternative 3 run 5/8 done.
+  Alternative 3 run 6/8 done.
+  Alternative 3 run 7/8 done.
+  Alternative 3 run 8/8 done.
+Alternative 3 completed.
+
+============================================================
+Part 3: Bottleneck Identification & Network Capacity Planning
+============================================================
+
+Proposed
+Throughput: 0.1341 (95% CI: 0.1327, 0.1354)
+Mean Latency: 18.6102 (95% CI: 18.5578, 18.6626)
+P99 Latency: 36.1548 (95% CI: 35.6400, 36.6696)
+Node 3 Average Queue: 0.0000 (95% CI: 0.0000, 0.0001)
+Node 3 Blocking Probability: 0.0000 (95% CI: 0.0000, 0.0000)
+Average Node Utilization:
+Node 1: 10.7239% (95% CI: 10.6057%, 10.8421%)
+Node 2: 13.3674% (95% CI: 13.1415%, 13.5934%)
+Node 3: 7.0483% (95% CI: 6.9662%, 7.1304%)
+Node 4: 7.8299% (95% CI: 7.7504%, 7.9094%)
+Node 5: 12.8975% (95% CI: 12.6485%, 13.1464%)
+Node 6: 13.4475% (95% CI: 12.8819%, 14.0132%)
+Node 7: 11.7324% (95% CI: 11.6142%, 11.8506%)
+
+Alternative 1
+Throughput: 0.1341 (95% CI: 0.1327, 0.1354)
+Mean Latency: 18.5897 (95% CI: 18.5408, 18.6386)
+P99 Latency: 36.1148 (95% CI: 35.6057, 36.6239)
+Node 3 Average Queue: 0.0000 (95% CI: 0.0000, 0.0000)
+Node 3 Blocking Probability: 0.0000 (95% CI: 0.0000, 0.0000)
+Average Node Utilization:
+Node 1: 17.8732% (95% CI: 17.6762%, 18.0702%)
+Node 2: 6.6837% (95% CI: 6.5707%, 6.7967%)
+Node 3: 7.0483% (95% CI: 6.9662%, 7.1304%)
+Node 4: 7.8299% (95% CI: 7.7504%, 7.9094%)
+Node 5: 12.8975% (95% CI: 12.6485%, 13.1464%)
+Node 6: 13.4475% (95% CI: 12.8819%, 14.0132%)
+Node 7: 11.7324% (95% CI: 11.6142%, 11.8506%)
+
+Alternative 2
+Throughput: 0.1341 (95% CI: 0.1327, 0.1354)
+Mean Latency: 18.6343 (95% CI: 18.5831, 18.6855)
+P99 Latency: 36.2018 (95% CI: 35.6990, 36.7046)
+Node 3 Average Queue: 0.0000 (95% CI: 0.0000, 0.0000)
+Node 3 Blocking Probability: 0.0000 (95% CI: 0.0000, 0.0000)
+Average Node Utilization:
+Node 1: 17.8732% (95% CI: 17.6762%, 18.0702%)
+Node 2: 13.3674% (95% CI: 13.1415%, 13.5934%)
+Node 3: 7.0483% (95% CI: 6.9662%, 7.1304%)
+Node 4: 5.5928% (95% CI: 5.5360%, 5.6496%)
+Node 5: 12.8975% (95% CI: 12.6485%, 13.1464%)
+Node 6: 13.4475% (95% CI: 12.8819%, 14.0132%)
+Node 7: 11.7324% (95% CI: 11.6142%, 11.8506%)
+
+Alternative 3
+Throughput: 0.1341 (95% CI: 0.1327, 0.1354)
+Mean Latency: 18.6121 (95% CI: 18.5600, 18.6641)
+P99 Latency: 36.1498 (95% CI: 35.6433, 36.6564)
+Node 3 Average Queue: 0.0000 (95% CI: 0.0000, 0.0000)
+Node 3 Blocking Probability: 0.0000 (95% CI: 0.0000, 0.0000)
+Average Node Utilization:
+Node 1: 13.4049% (95% CI: 13.2571%, 13.5526%)
+Node 2: 13.3674% (95% CI: 13.1415%, 13.5934%)
+Node 3: 7.0483% (95% CI: 6.9662%, 7.1304%)
+Node 4: 6.5249% (95% CI: 6.4587%, 6.5911%)
+Node 5: 12.8975% (95% CI: 12.6485%, 13.1464%)
+Node 6: 13.4475% (95% CI: 12.8819%, 14.0132%)
+Node 7: 11.7324% (95% CI: 11.6142%, 11.8506%)
+
+
+PAIRED T-TESTS: PROPOSED DESIGN VS ALTERNATIVES
+Metric: 99th Percentile End-to-End Latency
+Significance level: 0.05
+
+Proposed vs Alternative 1
+Mean paired difference: 0.0400 ms
+t-statistic: 0.6593
+p-value: 0.5308
+Result: No statistically significant difference.
+The alternative had lower average P99 latency.
+
+Proposed vs Alternative 2
+Mean paired difference: -0.0470 ms
+t-statistic: -2.1640
+p-value: 0.0672
+Result: No statistically significant difference.
+The proposed design had lower average P99 latency.
+
+Proposed vs Alternative 3
+Mean paired difference: 0.0050 ms
+t-statistic: 1.0000
+p-value: 0.3506
+Result: No statistically significant difference.
+The alternative had lower average P99 latency.
+
+All baseline and alternative capacity scenarios completed.
