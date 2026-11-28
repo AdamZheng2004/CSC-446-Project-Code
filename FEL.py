@@ -35,7 +35,7 @@ def process_event(event):
     event_time, event_type, packet, node_id = event
     current_time = event_time
 
-    # Identify event type.
+    # Identify event type and send to correct handle function.
     if event_type == ARRIVAL:
         handle_arrival(packet, node_id, current_time)
     elif event_type == DEPARTURE:
@@ -169,7 +169,7 @@ def handle_departure(packet, node_id, current_time):
         packet_latencies.append(packet.departure_time - packet.arrival_time)
         packet_departure_times.append(current_time)
 
-    # Schedule arrival at the next Node.
+    # Schedule arrival event at the next Node.
     else:
         packet.current_node = next_node
         schedule_event(FEL, current_time, ARRIVAL, packet, next_node)

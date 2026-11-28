@@ -20,13 +20,13 @@ Finally, it will run 8 runs per scenario for Part 3: Bottleneck Identification &
 The run takes around 15min on my laptop to complete.
 
 ## Files
-- main.py: Constants, node configuration, scenario setup, Welch's graph, and the main run.
+- main.py: Constants, node configuration, scenario setup, and the main run (pilot runs for Welch, baseline, and alternative capacity scenarios).
 - arrivals.py: NHPP arrival generation, plus service times and routing for each replication.
 - node.py: Packet and Node classes.
 - FEL.py: Future Event List and all event handling (arrivals, departures, blocking).
 - simulation.py: Runs one replication, computes the performance metrics, and the confidence interval function.
 - report.py: Prints the results, confidence intervals, and paired t-tests.
-- warmup.py: Runs Welch's method to create a graph for what to count as warmup.
-- welch_plot.png: Plot from warmup.py.
+- warmup.py: Runs Welch's method to determine the warm-up period (and creates its plot), and clears the statistics when the warm-up ends.
+- welch_plot.png: Plot from warmup.py, regenerated each time main.py runs.
 - requirements.txt: Library versions used
  

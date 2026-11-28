@@ -1,12 +1,12 @@
 # Imports
 import numpy as np
 import matplotlib
-matplotlib.use("Agg")
+matplotlib.use("Agg") # For saving picture of plot without opening a window.
 import matplotlib.pyplot as plt
 import FEL as fel
 
 
-# Welch's Method for Warm-up Determination.
+# Welch's Method for finding warm-up time.
 def welch_warmup(pilot_results, simulation_time, bucket_size, window, tolerance, plot_file):
     """
     Use Welch's method on the pilot replications to find the warm-up time.
@@ -29,7 +29,7 @@ def welch_warmup(pilot_results, simulation_time, bucket_size, window, tolerance,
     # Step 2: Average across the replications.
     average_curve = np.nanmean(bucket_means, axis=0)
 
-    # Step 3: Moving average with window w (shrinks near the start of the curve).
+    # Step 3: Moving average with window w.
     smoothed_curve = []
 
     for i in range(num_buckets - window):
@@ -38,8 +38,7 @@ def welch_warmup(pilot_results, simulation_time, bucket_size, window, tolerance,
 
     smoothed_curve = np.array(smoothed_curve)
 
-    # Step 4: Warm-up ends at the first bucket where the curve reaches the steady-state level (within the tolerance).
-    # Steady-state level is taken as the average of the second half of the smoothed curve.
+    # Step 4: Warm-up ends at the first bucket where the curve reaches the steady-state level within the tolerance.
     steady_level = np.mean(smoothed_curve[len(smoothed_curve) // 2:])
     close_enough = np.abs(smoothed_curve - steady_level) <= tolerance * steady_level
     warmup_bucket = int(np.where(close_enough)[0][0])
@@ -68,7 +67,6 @@ def welch_warmup(pilot_results, simulation_time, bucket_size, window, tolerance,
 def reset_statistics(warmup_time):
     """
     Clear all performance measurements at the end of the warm-up period.
-    Packets already in the network stay where they are, only their measured time starts now.
     """
     # Bring the Node trackers up to date, then clear them.
     for node in fel.nodes.values():

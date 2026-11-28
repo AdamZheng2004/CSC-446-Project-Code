@@ -68,10 +68,9 @@ def generate_arrivals(lam_low, lam_peak, simulation_time):
 def generate_input_stream(seed, simulation_time, node_configs):
     """
     Generate arrivals, service times and routing decisions for one seed.
-    These inputs are reused across all capacity scenarios.
     """
 
-    # Generate external arrivals.
+    # Generate arrivals.
     lam_low = 0.1
     lam_peak = 0.2
 

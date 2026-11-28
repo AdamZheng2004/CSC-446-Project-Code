@@ -1,5 +1,6 @@
 # Imports
 import numpy as np
+from scipy import stats
 import FEL as fel
 from node import Packet, create_nodes
 from warmup import reset_statistics
@@ -8,7 +9,6 @@ from warmup import reset_statistics
 def run_simulation(node_setup, input_stream, simulation_time, node_configs, warmup_time=0):
     """
     Run one simulation using the supplied Node configuration and input stream.
-    The run lasts warmup_time + simulation_time, statistics only cover the last simulation_time.
     """
     # Simulation ends after the warm-up period plus the measured period.
     end_time = warmup_time + simulation_time
@@ -39,7 +39,6 @@ def run_simulation(node_setup, input_stream, simulation_time, node_configs, warm
         fel.schedule_event(fel.FEL, arrival_time, fel.ARRIVAL, packet, 1)
 
     # Process events until simulation horizon.
-    final_time = 0.0
     warmup_done = (warmup_time == 0)
 
     while fel.FEL:
@@ -53,13 +52,11 @@ def run_simulation(node_setup, input_stream, simulation_time, node_configs, warm
 
         event = fel.FEL.pop(0)
         fel.process_event(event)
-        final_time = event[0]
 
     # Track unfinished visits at simulation cutoff.
     unfinished_counts = {i: 0 for i in range(1, 8)}
 
     for node_id, node in fel.nodes.items():
-
         active_packets = list(node.queue)
 
         # Packets currently receiving service.
@@ -163,7 +160,7 @@ def confidence_interval(values):
     std = np.std(values, ddof=1)
 
     # 95% CI, using DF = 8 runs - 1.
-    t_critical = 2.3646
+    t_critical = stats.t.ppf(0.975, df=len(values) - 1)
     margin_of_error = t_critical * std / np.sqrt(len(values))
 
     lower_bound = mean - margin_of_error

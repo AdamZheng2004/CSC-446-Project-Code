@@ -127,13 +127,8 @@ def print_capacity_results(scenario_results):
 
         alternative_results = scenario_results[alternative_name]
 
-        proposed_p99 = [
-            result["p99_latency"] for result in proposed_results
-        ]
-
-        alternative_p99 = [
-            result["p99_latency"] for result in alternative_results
-        ]
+        proposed_p99 = [result["p99_latency"] for result in proposed_results]
+        alternative_p99 = [result["p99_latency"] for result in alternative_results]
 
         # Paired differences: Proposed minus Alternative.
         differences = np.array(proposed_p99) - np.array(alternative_p99)

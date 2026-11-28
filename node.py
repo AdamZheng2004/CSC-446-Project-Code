@@ -4,10 +4,10 @@ import numpy as np
 
 # Packet Class.
 class Packet:
-    """
-    Obj to pass from Node to Node.
-    """
     def __init__(self, packet_id, arrival_time):
+        """
+        Obj to pass from Node to Node.
+        """
         self.id = packet_id
         self.arrival_time = arrival_time
         self.current_node = 1
@@ -17,10 +17,10 @@ class Packet:
 
 # Node Class.
 class Node:
-    """
-    To store the properties and current state of each Node.
-    """
     def __init__(self, name, servers, distribution, parameters, buffer_capacity=None):
+        """
+        To store the properties and current state of each Node.
+        """
         self.name = name
         self.servers = servers
         self.distribution = distribution
@@ -45,6 +45,7 @@ class Node:
         # Packets blocked while waiting to enter Node 3.
         self.buffer_capacity = buffer_capacity
         self.blocked_upstream = []
+
 
     def generate_service_time(self):
         """
@@ -84,6 +85,7 @@ class Node:
         else:
             raise ValueError("Invalid service time distribution.")
 
+
     def update_queue_length(self, current_time):
         """
         Track the time-weighted queue length.
@@ -91,6 +93,7 @@ class Node:
         elapsed_time = current_time - self.last_queue_update
         self.queue_area += len(self.queue) * elapsed_time
         self.last_queue_update = current_time
+
 
     def update_node_busy_time(self, current_time):
         """
@@ -100,6 +103,7 @@ class Node:
         self.total_busy_time += self.busy_servers * elapsed_time
         self.last_update_time = current_time
 
+
     def update_system_length(self, current_time):
         """
         Track the time-weighted number of packets in the Node.
@@ -107,6 +111,7 @@ class Node:
         elapsed_time = current_time - self.last_system_update
         self.system_area += (self.busy_servers + len(self.queue)) * elapsed_time
         self.last_system_update = current_time
+
 
     def can_accept_packet(self):
         """
