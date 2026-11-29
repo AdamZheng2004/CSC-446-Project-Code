@@ -52,10 +52,10 @@ Blocking Probability: 0.0000
 
 5. Little's Law Verification
 Node 1: L = 0.5417, Lambda*W = 0.5417, Difference = 0.0000
-Node 2: L = 0.2739, Lambda*W = 0.2739, Difference = 0.0000
+Node 2: L = 0.2739, Lambda*W = 0.2739, Difference = 0.0156
 Node 3: L = 0.2816, Lambda*W = 0.2816, Difference = 0.0000
-Node 4: L = 0.3871, Lambda*W = 0.3871, Difference = 0.0000
-Node 5: L = 0.3842, Lambda*W = 0.3842, Difference = 0.0000
+Node 4: L = 0.3871, Lambda*W = 0.3870, Difference = 0.0284
+Node 5: L = 0.3842, Lambda*W = 0.3841, Difference = 0.0441
 Node 6: L = 0.1505, Lambda*W = 0.1505, Difference = 0.0000
 Node 7: L = 0.4668, Lambda*W = 0.4668, Difference = 0.0000
 
@@ -81,7 +81,7 @@ Average Queue Length: 0.0000
 Blocking Probability: 0.0000
 
 5. Little's Law Verification
-Node 1: L = 0.5320, Lambda*W = 0.5320, Difference = 0.0000
+Node 1: L = 0.5320, Lambda*W = 0.5319, Difference = 0.0158
 Node 2: L = 0.2687, Lambda*W = 0.2687, Difference = 0.0000
 Node 3: L = 0.2770, Lambda*W = 0.2770, Difference = 0.0000
 Node 4: L = 0.3831, Lambda*W = 0.3831, Difference = 0.0000
@@ -111,13 +111,13 @@ Average Queue Length: 0.0000
 Blocking Probability: 0.0000
 
 5. Little's Law Verification
-Node 1: L = 0.5455, Lambda*W = 0.5455, Difference = 0.0000
-Node 2: L = 0.2779, Lambda*W = 0.2779, Difference = 0.0000
+Node 1: L = 0.5455, Lambda*W = 0.5455, Difference = 0.0114
+Node 2: L = 0.2779, Lambda*W = 0.2779, Difference = 0.0154
 Node 3: L = 0.2855, Lambda*W = 0.2855, Difference = 0.0000
 Node 4: L = 0.3909, Lambda*W = 0.3909, Difference = 0.0000
 Node 5: L = 0.3949, Lambda*W = 0.3949, Difference = 0.0000
-Node 6: L = 0.1562, Lambda*W = 0.1562, Difference = 0.0000
-Node 7: L = 0.4741, Lambda*W = 0.4741, Difference = 0.0000
+Node 6: L = 0.1562, Lambda*W = 0.1555, Difference = 0.4644
+Node 7: L = 0.4741, Lambda*W = 0.4740, Difference = 0.0154
 
 Starting Baseline Run 4
 1. Network Throughput
@@ -144,10 +144,10 @@ Blocking Probability: 0.0000
 Node 1: L = 0.5393, Lambda*W = 0.5393, Difference = 0.0000
 Node 2: L = 0.2707, Lambda*W = 0.2707, Difference = 0.0000
 Node 3: L = 0.2802, Lambda*W = 0.2802, Difference = 0.0000
-Node 4: L = 0.3908, Lambda*W = 0.3908, Difference = 0.0000
+Node 4: L = 0.3908, Lambda*W = 0.3907, Difference = 0.0287
 Node 5: L = 0.3915, Lambda*W = 0.3915, Difference = 0.0000
 Node 6: L = 0.1562, Lambda*W = 0.1562, Difference = 0.0000
-Node 7: L = 0.4674, Lambda*W = 0.4674, Difference = 0.0000
+Node 7: L = 0.4674, Lambda*W = 0.4674, Difference = 0.0070
 
 Starting Baseline Run 5
 1. Network Throughput
@@ -202,11 +202,11 @@ Blocking Probability: 0.0000
 
 5. Little's Law Verification
 Node 1: L = 0.5475, Lambda*W = 0.5475, Difference = 0.0000
-Node 2: L = 0.2758, Lambda*W = 0.2758, Difference = 0.0000
-Node 3: L = 0.2829, Lambda*W = 0.2829, Difference = 0.0000
+Node 2: L = 0.2758, Lambda*W = 0.2758, Difference = 0.0083
+Node 3: L = 0.2829, Lambda*W = 0.2829, Difference = 0.0171
 Node 4: L = 0.3976, Lambda*W = 0.3976, Difference = 0.0000
-Node 5: L = 0.3801, Lambda*W = 0.3801, Difference = 0.0000
-Node 6: L = 0.1526, Lambda*W = 0.1526, Difference = 0.0000
+Node 5: L = 0.3801, Lambda*W = 0.3799, Difference = 0.0442
+Node 6: L = 0.1526, Lambda*W = 0.1523, Difference = 0.1508
 Node 7: L = 0.4758, Lambda*W = 0.4758, Difference = 0.0000
 
 Starting Baseline Run 7
@@ -233,10 +233,10 @@ Blocking Probability: 0.0000
 5. Little's Law Verification
 Node 1: L = 0.5373, Lambda*W = 0.5373, Difference = 0.0000
 Node 2: L = 0.2751, Lambda*W = 0.2751, Difference = 0.0000
-Node 3: L = 0.2798, Lambda*W = 0.2798, Difference = 0.0000
-Node 4: L = 0.3955, Lambda*W = 0.3955, Difference = 0.0000
+Node 3: L = 0.2798, Lambda*W = 0.2798, Difference = 0.0140
+Node 4: L = 0.3955, Lambda*W = 0.3956, Difference = 0.0202
 Node 5: L = 0.3772, Lambda*W = 0.3772, Difference = 0.0000
-Node 6: L = 0.1580, Lambda*W = 0.1580, Difference = 0.0000
+Node 6: L = 0.1580, Lambda*W = 0.1577, Difference = 0.1631
 Node 7: L = 0.4660, Lambda*W = 0.4660, Difference = 0.0000
 
 Starting Baseline Run 8
@@ -263,11 +263,11 @@ Blocking Probability: 0.0000
 5. Little's Law Verification
 Node 1: L = 0.5296, Lambda*W = 0.5296, Difference = 0.0000
 Node 2: L = 0.2623, Lambda*W = 0.2623, Difference = 0.0000
-Node 3: L = 0.2792, Lambda*W = 0.2792, Difference = 0.0000
+Node 3: L = 0.2792, Lambda*W = 0.2791, Difference = 0.0174
 Node 4: L = 0.3952, Lambda*W = 0.3952, Difference = 0.0000
-Node 5: L = 0.3894, Lambda*W = 0.3894, Difference = 0.0000
+Node 5: L = 0.3894, Lambda*W = 0.3891, Difference = 0.0868
 Node 6: L = 0.1361, Lambda*W = 0.1361, Difference = 0.0000
-Node 7: L = 0.4637, Lambda*W = 0.4637, Difference = 0.0000
+Node 7: L = 0.4637, Lambda*W = 0.4636, Difference = 0.0158
 
 6. Baseline 95% Confidence Intervals
 Throughput: 0.1341 (95% CI: 0.1327, 0.1354)

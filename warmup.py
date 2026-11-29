@@ -84,6 +84,9 @@ def reset_statistics(warmup_time):
     fel.node3_arrival_attempts = 0
     fel.node3_blocked_packets = 0
 
+    for node_id in fel.node_arrivals:
+        fel.node_arrivals[node_id] = 0
+
     for times in fel.node_times.values():
         times.clear()
 

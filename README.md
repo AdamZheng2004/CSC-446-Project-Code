@@ -1,7 +1,7 @@
 # Adam Zheng
 # V01005151
 # CSC 446
-# 2026-11-27
+# 2026-11-28
 
 # CSC 446 Project Option B
 Discrete event simulation of a multi-tier edge-to-cloud packet processing network, written in Python.
@@ -17,7 +17,7 @@ This will first run 8 warmup runs for Welch's.
 Then it will run 8 more runs with warmup considered as the baseline (printing out all the stats in the terminal). 
 Finally, it will run 8 runs per scenario for Part 3: Bottleneck Identification & Network Capacity Planning and print the t-tests.
 
-The run takes around 15min on my laptop to complete.
+The full program takes around 30min to complete with my laptop.
 
 ## Files
 - main.py: Constants, node configuration, scenario setup, and the main run (pilot runs for Welch, baseline, and alternative capacity scenarios).

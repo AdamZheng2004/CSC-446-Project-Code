@@ -4,6 +4,7 @@ DEPARTURE = "DEPARTURE"
 
 # Performance Tracking
 node_times = {i: [] for i in range(1, 8)}
+node_arrivals = {i: 0 for i in range(1, 8)}
 packet_latencies = []
 packet_departure_times = []
 node3_arrival_attempts = 0
@@ -55,6 +56,9 @@ def handle_arrival(packet, node_id, current_time):
     # Check whether the Node can accept the packet (For Node 3, shouldn't have arrival event when buffer full).
     if not node.can_accept_packet():
         raise RuntimeError("Packet arrived at a full Node.")
+
+    # Count arrivals into the Node for Little's Law.
+    node_arrivals[node_id] += 1
 
     # Start service if a server is available.
     if node.busy_servers < node.servers:

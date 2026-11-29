@@ -21,6 +21,9 @@ def run_simulation(node_setup, input_stream, simulation_time, node_configs, warm
     fel.node3_arrival_attempts = 0
     fel.node3_blocked_packets = 0
 
+    for node_id in fel.node_arrivals:
+        fel.node_arrivals[node_id] = 0
+
     fel.FEL.clear()
     fel.packet_latencies.clear()
     fel.packet_departure_times.clear()
@@ -85,7 +88,7 @@ def run_simulation(node_setup, input_stream, simulation_time, node_configs, warm
     # 1. Network Throughput.
     throughput = len(fel.packet_latencies) / simulation_time
 
-    # 2. End-to-End Latency.
+    # 2. End-to-End Latency (System Response Time).
     if fel.packet_latencies:
         mean_latency = np.mean(fel.packet_latencies)
         p99_latency = np.percentile(fel.packet_latencies, 99)
@@ -114,13 +117,12 @@ def run_simulation(node_setup, input_stream, simulation_time, node_configs, warm
     for node_id, node in fel.nodes.items():
         L = node.system_area / simulation_time
 
+        arrival_count = fel.node_arrivals[node_id]
         completed_count = len(fel.node_times[node_id])
-        total_visits = completed_count + unfinished_counts[node_id]
 
-        if total_visits > 0:
-            arrival_rate = total_visits / simulation_time
-            total_visit_time = (sum(fel.node_times[node_id]) + fel.unfinished_node_times[node_id])
-            W = total_visit_time / total_visits
+        if arrival_count > 0 and completed_count > 0:
+            arrival_rate = arrival_count / simulation_time
+            W = np.mean(fel.node_times[node_id])
             lambda_W = arrival_rate * W
 
             if L > 0:
